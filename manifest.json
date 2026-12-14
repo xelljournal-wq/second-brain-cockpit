@@ -1,0 +1,10 @@
+{
+  "id": "second-brain-cockpit",
+  "name": "Second Brain Cockpit",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Turn your vault into a personal app: a glass dashboard of widgets (day timeline, tasks, habits, books, subscriptions, focus timer), a 3D galaxy of your notes and quick capture. Interface in Russian.",
+  "author": "xelljournal-wq",
+  "authorUrl": "https://github.com/xelljournal-wq",
+  "isDesktopOnly": false
+}
